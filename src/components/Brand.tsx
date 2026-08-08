@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/aum-logo.jpg.asset.json";
+import emblem from "@/assets/aum-emblem.png.asset.json";
 import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 
@@ -12,11 +12,11 @@ export function Brand({ className, compact = false }: { className?: string; comp
     >
       <span className="relative grid size-11 shrink-0 place-items-center overflow-hidden rounded-xl border border-primary/40 bg-navy-deep shadow-[var(--shadow-gold)] sm:size-12">
         <img
-          src={logo.url}
+          src={emblem.url}
           alt="AUM Sol Corp logo"
           width={96}
           height={96}
-          className="size-full scale-[1.9] object-cover object-[50%_35%]"
+          className="size-full object-contain p-0.5"
         />
       </span>
       <span className="min-w-0 leading-tight">
