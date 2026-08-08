@@ -52,7 +52,7 @@ function Block({ title, items }: { title: string; items: string[] }) {
 }
 
 function CourseDetails() {
-  const { course } = Route.useLoaderData();
+  const { course } = Route.useLoaderData() as { course: Course };
   const { openEnroll } = useEnroll();
 
   return (
