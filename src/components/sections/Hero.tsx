@@ -5,7 +5,7 @@ import { useEnroll } from "@/components/EnrollProvider";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/data/site";
 import heroImage from "@/assets/hero-student.jpg";
-import logo from "@/assets/aum-logo.jpg.asset.json";
+import emblem from "@/assets/aum-emblem.png.asset.json";
 
 const badges = [
   { label: "100% ONLINE CLASSES", icon: MonitorPlay },
@@ -95,12 +95,12 @@ export function Hero() {
               />
               <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 bg-navy-deep/85 px-5 py-4 backdrop-blur-md">
                 <img
-                  src={logo.url}
+                  src={emblem.url}
                   alt=""
                   width={80}
                   height={80}
                   loading="lazy"
-                  className="size-10 shrink-0 scale-[1.9] rounded-lg object-cover object-[50%_35%]"
+                  className="size-10 shrink-0 rounded-lg object-contain"
                 />
                 <p className="min-w-0 text-xs leading-snug font-semibold tracking-[0.12em] text-primary uppercase">
                   {site.institute}
