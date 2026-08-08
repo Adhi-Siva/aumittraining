@@ -3,10 +3,10 @@ import { ArrowLeft, BadgeCheck, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
 import { useEnroll } from "@/components/EnrollProvider";
-import { courses, getCourse } from "@/data/courses";
+import { courses, getCourse, type Course } from "@/data/courses";
 
 export const Route = createFileRoute("/courses/$slug")({
-  loader: ({ params }) => {
+  loader: ({ params }): { course: Course } => {
     const course = getCourse(params.slug);
     if (!course) throw notFound();
     return { course };
