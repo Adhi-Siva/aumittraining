@@ -36,7 +36,7 @@ export function Navbar() {
             <li key={link.label}>
               <Link
                 to="/"
-                hash={link.href.split("#")[1]}
+                hash={link.hash}
                 className="rounded-full px-3 py-2 text-[0.8rem] font-medium text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
               >
                 {link.label}
@@ -73,7 +73,7 @@ export function Navbar() {
             <li key={link.label}>
               <Link
                 to="/"
-                hash={link.href.split("#")[1]}
+                hash={link.hash}
                 onClick={() => setOpen(false)}
                 className="block rounded-xl px-4 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
               >

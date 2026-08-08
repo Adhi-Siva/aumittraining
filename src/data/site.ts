@@ -12,13 +12,13 @@ export const site = {
 };
 
 export const navLinks = [
-  { label: "Home", href: "/#home" },
-  { label: "About", href: "/#about" },
-  { label: "Courses", href: "/#courses" },
-  { label: "Professional Courses", href: "/#professional-courses" },
-  { label: "Why Choose Us", href: "/#why-choose-us" },
-  { label: "Training Approach", href: "/#training-approach" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Home", hash: "home" },
+  { label: "About", hash: "about" },
+  { label: "Courses", hash: "courses" },
+  { label: "Professional Courses", hash: "professional-courses" },
+  { label: "Why Choose Us", hash: "why-choose-us" },
+  { label: "Training Approach", hash: "training-approach" },
+  { label: "Contact", hash: "contact" },
 ];
 
 export const whyChooseUs = [

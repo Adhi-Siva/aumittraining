@@ -25,7 +25,7 @@ export function Footer() {
                 <li key={link.label}>
                   <Link
                     to="/"
-                    hash={link.href.split("#")[1]}
+                    hash={link.hash}
                     className="text-muted-foreground transition-colors hover:text-primary"
                   >
                     {link.label}
