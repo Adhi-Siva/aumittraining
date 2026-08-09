@@ -2,14 +2,14 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import type { Course } from "@/data/courses";
 import { Reveal } from "./Reveal";
+import { CourseIcon } from "./CourseIcon";
 
 export function CourseCard({ course, delay = 0 }: { course: Course; delay?: number }) {
   return (
     <Reveal delay={delay} className="h-full">
-      <article className="glass-card group flex h-full flex-col rounded-2xl p-6">
-        <span className="grid size-14 shrink-0 place-items-center rounded-xl border border-primary/30 bg-primary/10 font-display text-lg font-bold text-primary">
-          {course.icon}
-        </span>
+      <article className="glass-card group flex h-full flex-col rounded-2xl p-6 transition-transform duration-500 hover:-translate-y-1">
+        <CourseIcon name={course.slug} />
+
         <h3 className="mt-5 font-display text-xl font-bold text-primary">{course.name}</h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
           {course.tagline}
