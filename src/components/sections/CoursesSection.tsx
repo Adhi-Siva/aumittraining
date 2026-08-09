@@ -35,11 +35,10 @@ export function CoursesSection() {
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {professionalCourses.map((course, index) => (
               <Reveal key={course.name} delay={index * 60} className="h-full">
-                <article className="glass-card flex h-full flex-col items-center rounded-2xl p-6 text-center">
-                  <span className="grid size-14 place-items-center rounded-xl border border-primary/30 bg-primary/10 font-display text-lg font-bold text-primary">
-                    {course.icon}
-                  </span>
+                <article className="glass-card group flex h-full flex-col items-center rounded-2xl p-6 text-center transition-transform duration-500 hover:-translate-y-1">
+                  <CourseIcon name={course.name} />
                   <h3 className="mt-5 font-display text-lg font-bold text-primary">{course.name}</h3>
+
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {course.description}
                   </p>
