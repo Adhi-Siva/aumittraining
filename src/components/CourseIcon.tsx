@@ -3,7 +3,6 @@ import {
   Terminal,
   Braces,
   Code2,
-  Snake,
   Cloud,
   Server,
   ServerCog,
