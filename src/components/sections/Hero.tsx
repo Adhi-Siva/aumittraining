@@ -33,7 +33,9 @@ export function Hero() {
 
           <Reveal delay={80}>
             <h1 className="mt-6 font-display text-4xl leading-[1.08] font-extrabold sm:text-5xl lg:text-6xl">
-              Achieve Ur Mission
+              <span className="text-gradient-gold">A</span>chieve{" "}
+              <span className="text-gradient-gold">U</span>r{" "}
+              <span className="text-gradient-gold">M</span>ission
               <br />
               with <span className="text-gradient-gold">AUM IT</span>
             </h1>

@@ -18,7 +18,9 @@ export function CareerCta() {
       <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6">
         <Reveal>
           <p className="text-[0.7rem] font-semibold tracking-[0.24em] text-primary uppercase">
-            Achieve Ur Mission with AUM IT
+            <span className="text-gradient-gold">A</span>chieve{" "}
+            <span className="text-gradient-gold">U</span>r{" "}
+            <span className="text-gradient-gold">M</span>ission with AUM IT
           </p>
           <h2 className="mt-5 font-display text-3xl leading-tight font-bold sm:text-4xl lg:text-[2.75rem]">
             Your Future Starts With the{" "}

@@ -174,7 +174,10 @@ function CourseDetails() {
             Start Learning Today
           </p>
           <h2 className="mt-4 font-display text-2xl font-bold sm:text-3xl">
-            Achieve Ur Mission with <span className="text-gradient-gold">AUM IT</span>
+            <span className="text-gradient-gold">A</span>chieve{" "}
+            <span className="text-gradient-gold">U</span>r{" "}
+            <span className="text-gradient-gold">M</span>ission with{" "}
+            <span className="text-gradient-gold">AUM IT</span>
           </h2>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button variant="gold" size="lg" onClick={() => openEnroll(course.name)}>
