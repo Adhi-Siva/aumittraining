@@ -3,6 +3,8 @@ import { ArrowLeft, BadgeCheck, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
 import { useEnroll } from "@/components/EnrollProvider";
+import { CourseIcon } from "@/components/CourseIcon";
+
 import { courses, getCourse, type Course } from "@/data/courses";
 
 export const Route = createFileRoute("/courses/$slug")({
@@ -67,10 +69,9 @@ function CourseDetails() {
             <ArrowLeft className="size-4" />
             All Courses
           </Link>
-          <div className="mt-8 grid gap-8 lg:grid-cols-[auto_1fr] lg:items-center">
-            <span className="grid size-20 shrink-0 place-items-center rounded-2xl border border-primary/40 bg-primary/10 font-display text-2xl font-bold text-primary shadow-[var(--shadow-gold)]">
-              {course.icon}
-            </span>
+          <div className="group mt-8 grid gap-8 lg:grid-cols-[auto_1fr] lg:items-center">
+            <CourseIcon name={course.slug} size="lg" className="shadow-[var(--shadow-gold)]" />
+
             <div className="min-w-0">
               <h1 className="font-display text-3xl leading-tight font-extrabold sm:text-4xl lg:text-5xl">
                 <span className="text-gradient-gold">{course.name}</span> Training
