@@ -81,6 +81,20 @@
   --input: oklch(0.834 0.148 87 / 0.28);
   --ring: oklch(0.834 0.148 87 / 0.6);
 
+  /* Icon category accents — used by CourseIcon */
+  --icon-cyan: oklch(0.72 0.16 210);
+  --icon-blue: oklch(0.58 0.2 250);
+  --icon-indigo: oklch(0.56 0.18 285);
+  --icon-purple: oklch(0.62 0.18 300);
+  --icon-pink: oklch(0.7 0.18 350);
+  --icon-coral: oklch(0.7 0.16 45);
+  --icon-emerald: oklch(0.7 0.16 160);
+  --icon-teal: oklch(0.68 0.14 180);
+  --icon-amber: oklch(0.78 0.14 75);
+  --icon-orange: oklch(0.72 0.15 55);
+  --icon-sky: oklch(0.72 0.15 220);
+  --icon-violet: oklch(0.62 0.17 295);
+
   --gradient-gold: linear-gradient(135deg, var(--gold-bright), var(--gold) 45%, oklch(0.72 0.13 78));
   --gradient-navy: linear-gradient(160deg, var(--navy-deep), var(--navy) 55%, var(--royal));
   --gradient-hero: radial-gradient(
@@ -141,6 +155,26 @@
   }
 }
 
+@keyframes icon-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1deg);
+  }
+}
+
+@keyframes icon-pulse {
+  0%, 100% {
+    opacity: 0.6;
+    filter: blur(0px);
+  }
+  50% {
+    opacity: 1;
+    filter: blur(0.5px);
+  }
+}
+
 @utility text-gradient-gold {
   background: var(--gradient-gold);
   -webkit-background-clip: text;
@@ -197,5 +231,13 @@
   &[data-visible="true"] {
     opacity: 1;
     transform: none;
+  }
+}
+
+@utility animate-icon-float {
+  animation: icon-float 4s ease-in-out infinite;
+
+  &:hover {
+    animation-play-state: paused;
   }
 }
