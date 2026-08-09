@@ -3,6 +3,8 @@ import { ArrowLeft, BadgeCheck, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
 import { useEnroll } from "@/components/EnrollProvider";
+import { CourseIcon } from "@/components/CourseIcon";
+
 import { courses, getCourse, type Course } from "@/data/courses";
 
 export const Route = createFileRoute("/courses/$slug")({
