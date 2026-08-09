@@ -1,7 +1,9 @@
 import { SectionHeading } from "@/components/SectionHeading";
 import { CourseCard } from "@/components/CourseCard";
+import { CourseIcon } from "@/components/CourseIcon";
 import { Reveal } from "@/components/Reveal";
 import { courses, professionalCourses } from "@/data/courses";
+
 
 export function CoursesSection() {
   return (
