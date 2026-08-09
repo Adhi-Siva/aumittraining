@@ -95,7 +95,7 @@ export function CourseIcon({
 }) {
   const Glyph = iconMap[name] ?? GraduationCap;
   const category = categoryMap[name] ?? "programming";
-  const tokens = categoryTokens[category] ?? categoryTokens["programming"];
+  const tokens = (categoryTokens[category] ?? categoryTokens["programming"])!;
 
   return (
     <span
