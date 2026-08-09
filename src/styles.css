@@ -233,3 +233,11 @@
     transform: none;
   }
 }
+
+@utility animate-icon-float {
+  animation: icon-float 4s ease-in-out infinite;
+
+  &:hover {
+    animation-play-state: paused;
+  }
+}
