@@ -40,9 +40,6 @@ export function CareerCta() {
               Enroll Now
             </Button>
           </div>
-          <p className="mt-8 text-xs font-semibold tracking-[0.22em] text-primary/80 uppercase">
-            Build Your Skills. Build Your Future.
-          </p>
         </Reveal>
       </div>
     </section>
