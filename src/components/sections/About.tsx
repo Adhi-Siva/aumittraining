@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { AumTagline } from "@/components/AumWords";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/data/site";
-import logo from "@/assets/aum-logo.jpg.asset.json";
+import logo from "@/assets/icons/aum-logo.jpg.asset.json";
 
 const focus = [
   "Strong fundamentals",
