@@ -15,7 +15,6 @@ export const navLinks = [
   { label: "Home", hash: "home" },
   { label: "About", hash: "about" },
   { label: "Courses", hash: "courses" },
-  { label: "Professional Courses", hash: "professional-courses" },
   { label: "Why Choose Us", hash: "why-choose-us" },
   { label: "Training Approach", hash: "training-approach" },
   { label: "Contact", hash: "contact" },
