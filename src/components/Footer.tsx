@@ -75,11 +75,9 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-primary/20 px-4 py-6 text-center">
-        <p className="text-[0.72rem] font-semibold tracking-[0.18em] text-primary/90 sm:text-xs">
-          {site.footerLine}
-        </p>
-      </div>
+      <div className="border-t border-gray-700 pt-4 text-center text-gray-400">
+          © {new Date().getFullYear()} AUM Sol Corp. All Rights Reserved.
+        </div>
     </footer>
   );
 }
