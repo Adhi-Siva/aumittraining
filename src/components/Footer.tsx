@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, Phone } from "lucide-react";
+import { AumTagline } from "@/components/AumWords";
 import { Brand } from "./Brand";
 import { navLinks, site } from "@/data/site";
 
@@ -68,8 +69,9 @@ export function Footer() {
             </li>
           </ul>
           <p className="mt-6 text-sm text-muted-foreground">
-            {site.company} — {site.companyTagline}
+            {site.company} — <AumTagline />
           </p>
+
         </div>
       </div>
 

@@ -1,7 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import emblem from "@/assets/aum-emblem.png.asset.json";
+import { AumTagline } from "@/components/AumWords";
 import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
+
 
 export function Brand({ className, compact = false }: { className?: string; compact?: boolean }) {
   return (
@@ -28,10 +30,9 @@ export function Brand({ className, compact = false }: { className?: string; comp
             AUM IT Training Institute
           </span>
         ) : (
-          <span className="block truncate text-[0.6rem] tracking-[0.12em] text-muted-foreground sm:text-[0.68rem]">
-            {site.companyTagline}
-          </span>
+          <AumTagline className="block truncate text-[0.6rem] tracking-[0.12em] text-muted-foreground sm:text-[0.68rem]" />
         )}
+
       </span>
     </Link>
   );
