@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, Phone } from "lucide-react";
+import { AumTagline } from "@/components/AumWords";
 import { Brand } from "./Brand";
 import { navLinks, site } from "@/data/site";
 
