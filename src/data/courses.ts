@@ -352,19 +352,10 @@ export const courses: Course[] = [
   },
 ];
 
-export const professionalCourses = [
-  { name: "MS Word", icon: "W", description: "Professional document creation, formatting, templates and mail merge." },
-  { name: "MS Excel", icon: "X", description: "Formulas, pivot tables, charts and data analysis for the workplace." },
-  { name: "MS PowerPoint", icon: "P", description: "Impactful business presentations with clean design and animation." },
-  { name: "Tally", icon: "T", description: "Accounting, inventory, GST and business bookkeeping essentials." },
-  { name: "AutoCAD", icon: "A", description: "2D drafting and design fundamentals for engineering drawings." },
-];
-
 export const getCourse = (slug: string) => courses.find((c) => c.slug === slug);
 
 export const allCourseNames = [
   ...courses.map((c) => c.name),
   "Automation Testing – Selenium Java",
   "Automation Testing – Selenium Python",
-  ...professionalCourses.map((c) => c.name),
 ];
