@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { SectionHeading } from "@/components/SectionHeading";
+import { AumTagline } from "@/components/AumWords";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/data/site";
 import logo from "@/assets/aum-logo.jpg.asset.json";
