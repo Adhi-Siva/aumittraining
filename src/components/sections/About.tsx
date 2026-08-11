@@ -42,8 +42,9 @@ export function About() {
                   className="mx-auto w-full rounded-2xl border border-primary/20 object-cover"
                 />
                 <p className="mt-6 font-display text-lg font-bold text-primary">
-                  {site.company} – {site.companyTagline}
+                  {site.company} – <AumTagline />
                 </p>
+
                 <div className="gold-rule mx-auto mt-4 w-32" aria-hidden="true" />
                 <p className="mt-4 text-sm tracking-[0.1em] text-muted-foreground uppercase">
                   AUM IT Training Institute – Empowering Minds. Building Careers.

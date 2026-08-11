@@ -68,8 +68,9 @@ export function Footer() {
             </li>
           </ul>
           <p className="mt-6 text-sm text-muted-foreground">
-            {site.company} — {site.companyTagline}
+            {site.company} — <AumTagline />
           </p>
+
         </div>
       </div>
 

@@ -95,7 +95,7 @@ export function Hero() {
                 height={1280}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 bg-navy-deep/85 px-5 py-4 backdrop-blur-md">
+              <div className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-3 bg-navy-deep/85 px-4 py-4 text-center backdrop-blur-md">
                 <img
                   src={emblem.url}
                   alt=""
@@ -104,10 +104,11 @@ export function Hero() {
                   loading="lazy"
                   className="size-10 shrink-0 rounded-lg object-contain"
                 />
-                <p className="min-w-0 text-xs leading-snug font-semibold tracking-[0.12em] text-primary uppercase">
+                <p className="text-[0.7rem] leading-snug font-semibold tracking-[0.14em] text-primary uppercase sm:text-sm">
                   {site.institute}
                 </p>
               </div>
+
             </div>
             <div className="absolute -top-5 -right-3 rounded-2xl border border-primary/40 bg-navy-deep/90 px-4 py-3 text-center shadow-[var(--shadow-gold)] sm:-right-6">
               <p className="font-display text-xl font-bold text-primary">100%</p>
