@@ -13,6 +13,7 @@ import digitalMarketing from "@/assets/icons/digital-marketing.png";
 import manualTesting from "@/assets/icons/manual-testing.png";
 import automationTesting from "@/assets/icons/automation-testing.png";
 import dataAnalytics from "@/assets/icons/data-analytics.png";
+import advancedExcel from "@/assets/icons/advanced-excel.png";
 import msWord from "@/assets/icons/ms-word.png";
 import msExcel from "@/assets/icons/ms-excel.png";
 import msPowerpoint from "@/assets/icons/ms-powerpoint.png";
@@ -33,6 +34,7 @@ const iconMap: Record<string, string> = {
   "manual-testing": manualTesting,
   "automation-testing": automationTesting,
   "data-analytics": dataAnalytics,
+  "advanced-excel": advancedExcel,
   "MS Word": msWord,
   "MS Excel": msExcel,
   "MS PowerPoint": msPowerpoint,
