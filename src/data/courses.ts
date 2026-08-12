@@ -350,7 +350,40 @@ export const courses: Course[] = [
     duration: "10 – 12 weeks (weekday or weekend batches)",
     certification: commonCertification,
   },
+  {
+    slug: "advanced-excel",
+    name: "Advanced Excel",
+    tagline: "Master advanced formulas, dashboards, automation and data analysis with Excel.",
+    icon: "AX",
+    overview:
+      "A comprehensive Advanced Excel course designed for professionals who need to work with large datasets, complex formulas, pivot tables, Power Query, Power Pivot and interactive dashboards. You will also learn macros, VBA basics and automation techniques to boost productivity.",
+    audience: [
+      "Working professionals who use Excel daily",
+      "Analysts, accountants and finance professionals",
+      "Students and freshers targeting data roles",
+    ],
+    prerequisites: ["Basic Excel knowledge", "Basic understanding of formulas and charts"],
+    curriculum: [
+      { title: "Advanced Formulas & Functions", topics: ["Logical functions (IF, IFS, SWITCH)", "Lookup functions (VLOOKUP, HLOOKUP, INDEX, MATCH, XLOOKUP)", "Text and date functions", "Array formulas and dynamic arrays"] },
+      { title: "Data Analysis & Pivot Tables", topics: ["Pivot tables and pivot charts", "Slicers and timelines", "Grouping and calculated fields", "Power Query for data transformation"] },
+      { title: "Power Pivot & Data Models", topics: ["Data modelling basics", "Relationships between tables", "DAX fundamentals", "KPIs and calculated columns"] },
+      { title: "Dashboards & Visualisation", topics: ["Interactive dashboards", "Conditional formatting", "Dynamic charts", "Design best practices"] },
+      { title: "Automation & Macros", topics: ["Recording and editing macros", "VBA basics", "User-defined functions", "Automating repetitive tasks"] },
+    ],
+    keyConcepts: ["Advanced formulas", "Pivot tables", "Power Query", "Power Pivot", "Dashboards", "VBA automation"],
+    exercises: ["Formula-based data cleaning tasks", "Pivot table analysis challenges", "Power Query transformation exercises", "Dashboard build projects"],
+    projects: ["Sales performance dashboard with slicers", "Automated expense tracker with macros"],
+    outcomes: [
+      "Build complex, error-free formulas and reports",
+      "Create interactive dashboards and visualisations",
+      "Automate repetitive tasks with macros and VBA",
+    ],
+    methodology: commonMethodology,
+    duration: "6 – 8 weeks (weekday or weekend batches)",
+    certification: commonCertification,
+  },
 ];
+
 
 export const professionalCourses = [
   { name: "MS Word", icon: "W", description: "Professional document creation, formatting, templates and mail merge." },
